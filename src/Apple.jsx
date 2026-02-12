@@ -15,7 +15,7 @@ import image4 from './images/home/watch-series-5.jpg'
 import image5 from './images/home/apple-card.jpg'
 import image6 from './images/home/apple-tv-background.jpg'
 import image7 from './images/home/air-pods.jpg'
-
+import AppleVideos from './Applevideos';
 
 function ApplePage(){
    return(
@@ -161,6 +161,7 @@ function ApplePage(){
 				</div>
 			</div>	
 		</section>
+
 		<section className="fifth-heghlight-wrapper gap white"> 
 			<div className="left-side-wrapper">
 				<div className="top-logo-wrapper">
@@ -201,11 +202,22 @@ function ApplePage(){
 		</section>
 		
 
-      <section>
+		      
+		        <h1 className='center'>Videos Bout Apple Company</h1>
 
+      
+					<div>
+			            <AppleVideos/>
+						<div className='center'>
+		                 <h3>Description</h3>
+		                  <p className='desc'>I integrated the Apple YouTube videos into my React project using the YouTube Data API.
+The application fetches the latest videos dynamically using fetch() inside the useEffect hook.
+Each video’s videoId from the API response is used to generate an embedded YouTube player with an iframe.
+The videos are displayed in a responsive layout using CSS Flexbox/Grid.
+Since the data comes directly from the official Apple YouTube channel, the videos are automatically self-updating whenever new content is uploaded.</p>
+					    </div>
+	 				</div>
 
-		
-	  </section>
 
 
 

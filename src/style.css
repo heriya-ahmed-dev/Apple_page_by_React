@@ -326,3 +326,33 @@ body {
    color: black;
    margin-bottom: 10px;
  }
+
+ .videos{
+    background-color: rgb(192, 162, 162);
+    width: 350px;
+    height: 200px;
+    margin: 10px;
+    border-radius: 10px;
+ }
+
+ .flex{
+    display: flex;
+    margin: 80px;
+	flex-wrap: wrap;
+	justify-content: center;
+
+ }
+
+ .center{
+    text-align: center;
+    margin-top: 70px;
+ }
+
+ .desc{
+	background-color: #6572b2;
+	width: 800px;
+	margin: 10px auto;
+	font-size: 15px;
+	height: 110px;
+	padding: 15px;
+ }
